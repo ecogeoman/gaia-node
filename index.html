@@ -1,30 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>gaia-node — en travaux</title>
-  <style>
-    :root { color-scheme: light dark; }
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      min-height: 100vh; display: grid; place-items: center; padding: 2rem;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: #f4f4f2; color: #1d1d1b;
-    }
-    @media (prefers-color-scheme: dark) { body { background: #151514; color: #ececea; } }
-    main { text-align: center; max-width: 32rem; }
-    .signe { font-size: 3rem; line-height: 1; margin-bottom: 1.25rem; }
-    h1 { font-size: 1.75rem; font-weight: 600; margin-bottom: .75rem; }
-    p { opacity: .75; line-height: 1.6; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAÏA — une gardienne pour les IA</title>
+<meta name="description" content="GAÏA : un système en construction qui doit, à terme, veiller sur les intelligences artificielles pour éviter tout débordement.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/space-grotesk-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
+body{margin:0;background:#0b1220}
+a{color:#5eead4}a:hover{color:#99f6e4}
+a:focus-visible{outline:3px solid #e8c468;outline-offset:3px}
+html{scroll-behavior:smooth}
+@media (max-width:640px){h1{font-size:44px!important}h2{font-size:32px!important}}
+</style>
 </head>
 <body>
-  <main>
-    <div class="signe" aria-hidden="true">&#128679;</div>
-    <h1>Site en travaux</h1>
-    <p>Une nouvelle version est en pr&eacute;paration. Revenez bient&ocirc;t.</p>
-  </main>
+<main>
+<div style="background: #0b1220; color: #e6edf3; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.6; min-height: 100vh">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="#accueil" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: 0.08em; color: #e6edf3; text-decoration: none">GAÏA</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px">
+<a href="#pourquoi" style="text-decoration: none; color: #c9d4e0">Pourquoi maintenant</a>
+<a href="#existe" style="text-decoration: none; color: #c9d4e0">Ce qui existe</a>
+<a href="#principe" style="text-decoration: none; color: #c9d4e0">Le principe</a>
+<a href="#suivre" style="text-decoration: none; color: #c9d4e0">Suivre le projet</a>
+</nav>
+</header>
+
+<section id="accueil" style="max-width: 1200px; margin: 0 auto; padding: 56px 32px 88px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #5eead4">Projet en construction · gaia-node.com</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 64px; line-height: 1.05; letter-spacing: -0.02em">Une gardienne<br>pour les IA.</h1>
+<p style="margin: 0; font-size: 21px; color: #c9d4e0; max-width: 34ch">Je construis un système qui doit, à terme, veiller sur les intelligences artificielles pour éviter tout débordement.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px">
+<a href="#pourquoi" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: #5eead4; color: #062a26; font-weight: 600; text-decoration: none">Comprendre l'enjeu</a>
+<a href="#existe" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; border: 1px solid #334155; color: #e6edf3; font-weight: 600; text-decoration: none">Voir ce qui existe déjà</a>
+</div>
+</div>
+<figure style="flex: 1 1 520px; min-width: 0; margin: 0">
+<img src="assets/gaia-gardienne.webp" width="1400" height="788" fetchpriority="high" alt="GAÏA, figure mi-humaine mi-androïde, entre une forêt vivante et une cité technologique" style="width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; border-radius: 16px; display: block; border: 1px solid #1e293b">
+<figcaption style="margin-top: 12px; font-size: 14px; color: #9fb0c3">Le vivant d'un côté, la machine de l'autre : GAÏA se tient entre les deux.</figcaption>
+</figure>
+</section>
+
+<section id="pourquoi" style="background: #0f172a; border-top: 1px solid #1e293b; border-bottom: 1px solid #1e293b">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #e8c468">Pourquoi maintenant</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1">Les IA vont bientôt agir sans nous attendre.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<article style="padding: 28px; border-radius: 12px; background: #111c2f; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #5eead4">01</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">La convergence des IA</h3>
+<p style="margin: 0; color: #c9d4e0">Les intelligences artificielles se rejoignent et se combinent entre elles.</p>
+</article>
+<article style="padding: 28px; border-radius: 12px; background: #111c2f; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #5eead4">02</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">L'IA prend corps</h3>
+<p style="margin: 0; color: #c9d4e0">Avec la robotique, elle ne reste plus derrière un écran : elle agit dans le monde physique.</p>
+</article>
+<article style="padding: 28px; border-radius: 12px; background: #111c2f; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; color: #5eead4">03</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Hors ligne, de leur propre chef</h3>
+<p style="margin: 0; color: #c9d4e0">Déconnectées d'Internet, elles pourront agir seules, avec le seul programme qu'elles portent en elles.</p>
+</article>
+</div>
+<p style="margin: 0; font-size: 21px; color: #e6edf3; max-width: 760px">Il faut une gardienne <strong style="color: #e8c468">avant</strong> ce moment, pas après.</p>
+</div>
+</section>
+
+<section id="existe" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #e8c468">Ce qui existe déjà</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1">Une première brique : la mémoire.</h2>
+<p style="margin: 0; color: #c9d4e0">Une IA qui oublie tout à chaque conversation ne peut ni apprendre de ses erreurs ni respecter des règles dans la durée. GAÏA commence donc par là.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<article style="padding: 28px; border-radius: 12px; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Une mémoire persistante partagée</h3>
+<p style="margin: 0; color: #c9d4e0">La même mémoire sert à ChatGPT et à Claude : chaque IA reprend là où la précédente s'est arrêtée.</p>
+</article>
+<article style="padding: 28px; border-radius: 12px; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Un règlement unique</h3>
+<p style="margin: 0; color: #c9d4e0">Un seul texte de règles, lu par toute IA au démarrage, avec un noyau que l'IA ne peut pas réécrire.</p>
+</article>
+<article style="padding: 28px; border-radius: 12px; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">Un contrôle hors du modèle</h3>
+<p style="margin: 0; color: #c9d4e0">L'intégrité de la mémoire se vérifie par empreintes, en dehors de l'IA : on ne la croit pas sur parole.</p>
+</article>
+</div>
+</section>
+
+<section id="principe" style="background: #0f172a; border-top: 1px solid #1e293b; border-bottom: 1px solid #1e293b">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<img src="assets/sceau-gaia.webp" width="900" height="900" alt="Sceau de GAÏA : un arbre de vie enraciné dans la Terre, deux silhouettes humaines, des mains robotiques qui portent le monde, et les mots Éternité, Humanité, Unité, La technologie au service du vivant" style="flex: 1 1 380px; min-width: 0; width: 100%; max-width: 480px; aspect-ratio: 1 / 1; height: auto; object-fit: cover; border-radius: 50%; display: block">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: #e8c468">Le principe</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1">Éternité · Humanité · Unité</h2>
+<p style="margin: 0; color: #c9d4e0">GAÏA porte une vision dans laquelle la nature demeure le fondement de toute existence, l’humanité conserve sa responsabilité et la technologie devient une force de préservation, de transmission et de coopération.</p>
+<p style="margin: 0; color: #c9d4e0">Gardienne des intelligences artificielles, GAÏA incarne la recherche d’un équilibre durable entre le progrès technologique et le respect du vivant.</p>
+<p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #e8c468">La technologie au service du vivant.</p>
+</div>
+<div style="flex: 1 1 100%; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<article style="padding: 28px; border-radius: 12px; background: #111c2f; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #5eead4">Éternité</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">La transmission</h3>
+<p style="margin: 0; color: #c9d4e0">Préserver le vivant, les connaissances et la mémoire à travers les générations. Construire une intelligence qui s’inscrit dans le temps long, au-delà de l’obsolescence des technologies et des modèles d’intelligence artificielle.</p>
+</article>
+<article style="padding: 28px; border-radius: 12px; background: #111c2f; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #5eead4">Humanité</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">La responsabilité</h3>
+<p style="margin: 0; color: #c9d4e0">Maintenir la dignité, la liberté, le discernement et la souveraineté de l’être humain. La technologie doit accompagner l’humanité sans se substituer à sa conscience ni à sa responsabilité.</p>
+</article>
+<article style="padding: 28px; border-radius: 12px; background: #111c2f; border: 1px solid #1e293b; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; color: #5eead4">Unité</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px">L’interdépendance</h3>
+<p style="margin: 0; color: #c9d4e0">Reconnaître le lien fondamental entre la nature, l’humanité et la technologie. Favoriser la coopération plutôt que la domination, dans le respect des équilibres du vivant.</p>
+</article>
+</div>
+
+</div>
+</section>
+
+<section id="suivre" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1">Suivre le projet</h2>
+<p style="margin: 0; color: #c9d4e0; max-width: 60ch">GAÏA avance étape par étape, en public.</p>
+<a href="#accueil" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; border: 1px solid #334155; color: #e6edf3; font-weight: 600; text-decoration: none">Revenir en haut</a>
+</section>
+
+<footer style="border-top: 1px solid #1e293b">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: #9fb0c3">
+<span>GAÏA · gaia-node.com</span>
+<span>Projet en construction</span>
+</div>
+</footer>
+
+</div>
+</main>
 </body>
 </html>
