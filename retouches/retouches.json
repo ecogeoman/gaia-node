@@ -2,7 +2,7 @@
   "index": {
     "tous": {
       "body > main:nth-of-type(1) > section:nth-of-type(4) > div:nth-of-type(1)": {
-        "height": "221px",
+        "min-height": "221px",
         "padding-top": "32px"
       }
     }
@@ -10,7 +10,7 @@
   "fondements": {
     "tous": {
       "body > main:nth-of-type(1) > section:nth-of-type(1)": {
-        "height": "468px",
+        "min-height": "468px",
         "padding-top": "79px"
       }
     }
