@@ -1,62 +1,17 @@
 <!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GAÏA — architecture</title>
-<meta name="description" content="Une intelligence de coordination et de supervision, indépendante des modèles qu’elle encadre.">
-<meta name="robots" content="noindex">
-<link rel="icon" href="assets/sceau-gaia-logo.webp" type="image/webp">
-<style>
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2')}
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
-body{margin:0;background:#091B17}
-a{color:#C9AB73}a:hover{color:#e3cb98}
-a:focus-visible{outline:3px solid #62CFC3;outline-offset:3px}
-@media (max-width:640px){h1{font-size:40px!important}}
-@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-</style>
-</head>
-<body>
-<div style="background: #091B17; color: #F0EEE3; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.6">
-<header style="background: #091B17; border-bottom: 1px solid #183B30">
-<div style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: center">
-<a href="./" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F0EEE3"><img src="assets/sceau-gaia-logo.webp" alt="" width="40" height="40" style="width: 40px; height: 40px; border-radius: 50%; display: block"><span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 30px; font-weight: 600; letter-spacing: 0.06em">GAÏA</span></a>
-<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 16px"><a href="./" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Accueil</a><a href="vision.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Vision</a><a href="fondements.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Fondements</a><a href="architecture.html" aria-current="page" style="text-decoration: none; color: #C9AB73; padding: 12px 0; border-bottom: 2px solid #C9AB73">Architecture</a><a href="laboratoire.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Laboratoire</a><a href="journal.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Journal</a></nav>
-</div>
-</header>
-<main>
-<section style="background: #F0EEE3; color: #091B17">
-<div style="max-width: 1240px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 72px; padding-bottom: 80px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
-<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #7a5f2e">Architecture —</p>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 46px; line-height: 1.05; color: #091B17">Une intelligence de coordination et de supervision, indépendante des modèles qu’elle encadre.</h1>
-<p style="margin: 0; color: #2c3d35; ">Une structure modulaire centrée sur la responsabilité humaine, pour superviser les IA, encadrer leurs usages et partager une mémoire commune.</p>
-</div>
-<figure style="flex: 1 1 520px; min-width: 0; margin: 0; display: flex; flex-direction: column">
-<div style="padding: 14px 24px; background: #F0EEE3; color: #091B17; border: 1px solid #C9AB73; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">Responsabilité humaine</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em">ORIENTATION · SUPERVISION · DÉCISION</span></div>
-<div aria-hidden="true" style="width: 2px; height: 28px; background: #C9AB73; margin: 0 auto"></div>
-<div style="padding: 14px 24px; background: #183B30; color: #F0EEE3; border: 1px solid #183B30; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">GAÏA</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em">CADRE · SUPERVISION · GARDE-FOUS</span></div>
-<div aria-hidden="true" style="width: 2px; height: 28px; background: #C9AB73; margin: 0 auto"></div>
-<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px"><div style="padding: 14px 24px; background: #F0EEE3; color: #091B17; border: 1px solid #C9AB73; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">IA 1</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em">MODÈLE</span></div><div style="padding: 14px 24px; background: #F0EEE3; color: #091B17; border: 1px solid #C9AB73; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">IA 2</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em">MODÈLE</span></div><div style="padding: 14px 24px; background: #F0EEE3; color: #091B17; border: 1px solid #C9AB73; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">IA 3</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em">MODÈLE</span></div></div>
-<div aria-hidden="true" style="width: 2px; height: 28px; background: #C9AB73; margin: 0 auto"></div>
-<div style="padding: 14px 24px; background: #F0EEE3; color: #091B17; border: 1px solid #C9AB73; text-align: center; display: flex; flex-direction: column; gap: 2px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">Mémoire partagée</strong><span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em">CONNAISSANCES · CONTEXTE · TRAÇABILITÉ</span></div>
-<figcaption style="margin-top: 16px; font-size: 14px; color: #4a5a52">Schéma conceptuel de l’architecture cible, non représentation d’un système entièrement opérationnel.</figcaption>
-</figure>
-</div>
-</section>
-</main>
-<footer style="background: #091B17; border-top: 1px solid #183B30">
-<div style="max-width: 1240px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; font-size: 14px; color: #b9c7bd">
-<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 20px; color: #F0EEE3">GAÏA</span>
-<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 18px; color: #C9AB73">La technologie au service du vivant.</span>
-<span>gaia-node.com · projet de recherche en construction</span>
-</div>
-</footer>
-</div>
-</body>
-</html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex"><meta name="description" content="L’architecture conceptuelle de coordination et de supervision de GAÏA."><title>GAÏA — Architecture</title><link rel="icon" href="assets/sceau-gaia-logo.webp" type="image/webp"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body><a class="skip-link" href="#contenu">Aller au contenu</a><header class="site-header"><div class="shell nav-wrap"><a class="brand" href="index.html" aria-label="GAÏA, accueil"><img src="assets/sceau-gaia-logo.webp" alt=""><span>GAÏA</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button><nav aria-label="Navigation principale"><ul class="nav-list" id="navigation"><li><a href="index.html">Accueil</a></li><li><a href="vision.html">Vision</a></li><li><a href="fondements.html">Fondements</a></li><li><a href="architecture.html" aria-current="page">Architecture</a></li><li><a href="laboratoire.html">Laboratoire</a></li><li><a href="journal.html">Journal</a></li></ul></nav></div></header>
+<main id="contenu">
+  <section class="page-hero"><div class="shell"><p class="eyebrow">Architecture</p><h1 class="page-title">Une intelligence de coordination et de supervision, <span class="gold">indépendante des modèles qu’elle encadre.</span></h1><p class="lead">Une structure modulaire centrée sur la responsabilité humaine, pour superviser les IA, encadrer leurs usages et partager une mémoire commune.</p></div></section>
+  <section class="section forest"><div class="shell"><div class="section-header reveal"><p class="eyebrow">Architecture cible</p><h2>Orienter, superviser, mémoriser.</h2></div><div class="architecture reveal" role="img" aria-label="Schéma reliant la responsabilité humaine à GAÏA, aux intelligences artificielles et à une mémoire partagée">
+    <div class="arch-node human"><strong>Responsabilité humaine</strong><span>Orientation · supervision · décision</span></div><div class="arch-line one"></div><div class="arch-node gaia"><strong>GAÏA</strong><span>Cadre · coordination · garde-fous</span></div>
+    <div class="arch-node memory"><strong>Mémoire partagée</strong><span>Connaissances · contexte · traçabilité</span></div><div class="arch-line two"></div><div class="arch-node agents"><strong>IA 1 · IA 2 · IA 3</strong><span>Modèles et agents encadrés</span></div>
+  </div><p class="architecture-note">Schéma conceptuel de l’architecture cible. Il ne représente pas un système entièrement opérationnel.</p></div></section>
+  <section class="section ivory"><div class="shell"><div class="cards reveal">
+    <article class="card"><span class="card-index">PRINCIPE</span><h3>Indépendance</h3><p>La supervision ne doit pas dépendre d’un seul fournisseur, d’un seul modèle ou d’une seule mémoire interne.</p></article>
+    <article class="card"><span class="card-index">PRINCIPE</span><h3>Traçabilité</h3><p>Les décisions, règles et changements significatifs doivent pouvoir être relus, comparés et expliqués.</p></article>
+    <article class="card"><span class="card-index">PRINCIPE</span><h3>Responsabilité</h3><p>L’humain fixe la direction, arbitre les conflits et conserve la décision dans les opérations sensibles.</p></article>
+  </div></div></section>
+  <section class="cta-band"><div class="shell cta-grid"><p>L’architecture reste une hypothèse tant qu’elle n’est pas confrontée à des expériences documentées.</p><a class="button" href="laboratoire.html">Entrer au laboratoire</a></div></section>
+</main><footer class="site-footer"><div class="shell footer-grid"><span class="footer-name">GAÏA</span><span class="footer-motto">La technologie au service du vivant.</span><span class="footer-meta">gaia-node.com<br>Projet de recherche en construction</span></div></footer></body></html>

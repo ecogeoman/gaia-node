@@ -1,73 +1,75 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GAÏA — accueil</title>
-<meta name="description" content="GAÏA, projet de recherche : veiller sur les intelligences artificielles et préserver le vivant.">
-<meta name="robots" content="noindex">
-<link rel="icon" href="assets/sceau-gaia-logo.webp" type="image/webp">
-<style>
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2')}
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}
-body{margin:0;background:#091B17}
-a{color:#C9AB73}a:hover{color:#e3cb98}
-a:focus-visible{outline:3px solid #62CFC3;outline-offset:3px}
-@media (max-width:640px){h1{font-size:40px!important}}
-@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="GAÏA, projet de recherche : veiller sur les intelligences artificielles et préserver le vivant.">
+  <title>GAÏA — Veiller sur les intelligences</title>
+  <link rel="icon" href="assets/sceau-gaia-logo.webp" type="image/webp">
+  <link rel="preload" href="assets/gaia-gardienne-editoriale.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<div style="background: #091B17; color: #F0EEE3; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.6">
-<header style="background: #091B17; border-bottom: 1px solid #183B30">
-<div style="max-width: 1240px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: center">
-<a href="./" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F0EEE3"><img src="assets/sceau-gaia-logo.webp" alt="" width="40" height="40" style="width: 40px; height: 40px; border-radius: 50%; display: block"><span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 30px; font-weight: 600; letter-spacing: 0.06em">GAÏA</span></a>
-<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 16px"><a href="./" aria-current="page" style="text-decoration: none; color: #C9AB73; padding: 12px 0; border-bottom: 2px solid #C9AB73">Accueil</a><a href="vision.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Vision</a><a href="fondements.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Fondements</a><a href="architecture.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Architecture</a><a href="laboratoire.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Laboratoire</a><a href="journal.html" style="text-decoration: none; color: #F0EEE3; padding: 12px 0; border-bottom: 2px solid transparent">Journal</a></nav>
-</div>
-</header>
-<main>
-<section style="position: relative; overflow: hidden; background: #091B17">
-<div style="max-width: 1240px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 72px; padding-bottom: 80px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
-<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #C9AB73">Projet de recherche —</p>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 64px; line-height: 1.05; color: #F0EEE3">Veiller sur les intelligences.<br>Préserver le vivant.</h1>
-<div style="width: 64px; height: 2px; background: #C9AB73"></div>
-<p style="margin: 0; color: #c8d3cb; ">À mesure que les intelligences artificielles gagnent en autonomie, une question devient essentielle : comment garantir que leur évolution demeure compatible avec la préservation du vivant et la responsabilité humaine ?</p>
-<p style="margin: 0; color: #c8d3cb; ">GAÏA est un projet expérimental qui explore la construction d’une intelligence gardienne, capable d’encadrer, de coordonner et de superviser d’autres systèmes d’intelligence artificielle.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px"><a href="vision.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #C9AB73; color: #091B17; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 20px; font-weight: 600; text-decoration: none">Découvrir GAÏA →</a><a href="laboratoire.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border: 1px solid #F0EEE3; color: #F0EEE3; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 20px; font-weight: 600; text-decoration: none">Explorer le laboratoire →</a></div>
-</div>
-<figure style="flex: 1 1 560px; min-width: 0; margin: 0"><img src="assets/gaia-gardienne.webp" alt="GAÏA, mi-humaine mi-androïde, entre une forêt vivante et une cité technologique" style="width: 100%; aspect-ratio: 16 / 9; height: auto; object-fit: cover; display: block; border: 1px solid #183B30"></figure>
-</div>
-</section>
-<section style="background: #F0EEE3; color: #091B17">
-<div style="max-width: 1240px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 48px; padding-bottom: 48px; display: flex; flex-wrap: wrap; gap: 32px 48px; align-items: center">
-<p style="flex: 1 1 380px; margin: 0; font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 44px; line-height: 1.1; color: #183B30">Éternité · Humanité · Unité</p>
-<div style="flex: 2 1 560px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 24px">
-<a href="fondements.html" style="text-decoration: none; color: #091B17; border-left: 1px solid #C9AB73; padding-left: 20px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">Éternité</strong><br><span style="font-size: 15px; color: #33453d">Préserver le temps long et les conditions du vivant</span></a>
-<a href="fondements.html" style="text-decoration: none; color: #091B17; border-left: 1px solid #C9AB73; padding-left: 20px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">Humanité</strong><br><span style="font-size: 15px; color: #33453d">Placer la responsabilité humaine au cœur des intelligences</span></a>
-<a href="fondements.html" style="text-decoration: none; color: #091B17; border-left: 1px solid #C9AB73; padding-left: 20px"><strong style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 24px; font-weight: 600">Unité</strong><br><span style="font-size: 15px; color: #33453d">Relier intelligences, humains et nature dans un même équilibre</span></a>
-</div>
-</div>
-</section>
-<section style="background: #183B30">
-<div style="max-width: 1240px; margin: 0 auto; padding-left: 32px; padding-right: 32px; box-sizing: border-box; padding-top: 28px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
-<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.18em; color: #62CFC3">RECHERCHE — GAÏA LAB</p>
-<p style="margin: 0; flex: 1 1 420px; color: #F0EEE3">Explorer des méthodes, des cadres et des architectures de supervision pour des IA sûres, responsables et compatibles avec le vivant.</p>
-<a href="laboratoire.html" style="color: #C9AB73; font-weight: 600">Voir les axes de recherche →</a>
-</div>
-</section>
-</main>
-<footer style="background: #091B17; border-top: 1px solid #183B30">
-<div style="max-width: 1240px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; font-size: 14px; color: #b9c7bd">
-<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 20px; color: #F0EEE3">GAÏA</span>
-<span style="font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 18px; color: #C9AB73">La technologie au service du vivant.</span>
-<span>gaia-node.com · projet de recherche en construction</span>
-</div>
-</footer>
-</div>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="index.html" aria-label="GAÏA, accueil"><img src="assets/sceau-gaia-logo.webp" alt=""><span>GAÏA</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+      <nav aria-label="Navigation principale"><ul class="nav-list" id="navigation">
+        <li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="vision.html">Vision</a></li><li><a href="fondements.html">Fondements</a></li><li><a href="architecture.html">Architecture</a></li><li><a href="laboratoire.html">Laboratoire</a></li><li><a href="journal.html">Journal</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media"><img src="assets/gaia-gardienne-editoriale.webp" alt="GAÏA, gardienne mi-humaine mi-androïde, au cœur d’une forêt vivante"></div>
+      <div class="shell"><div class="hero-content">
+        <p class="eyebrow">Projet de recherche · Intelligence gardienne</p>
+        <h1 class="display" id="hero-title">Veiller sur les intelligences.<br><span class="gold">Préserver le vivant.</span></h1>
+        <div class="gold-rule"></div>
+        <p class="hero-copy">À mesure que les intelligences artificielles gagnent en autonomie, une question devient essentielle : comment garantir que leur évolution demeure compatible avec la préservation du vivant et la responsabilité humaine&nbsp;?</p>
+        <div class="hero-actions"><a class="button" href="vision.html">Découvrir la vision</a><a class="button ghost" href="laboratoire.html">Explorer le laboratoire</a></div>
+      </div></div>
+      <p class="hero-caption">Nature · Humanité · Technologie</p>
+    </section>
+
+    <section class="manifesto">
+      <div class="shell manifesto-grid reveal">
+        <div><p class="eyebrow dark">Une direction</p><p class="serif-lead">Construire les mécanismes de supervision avant que l’autonomie ne dépasse nos capacités de contrôle.</p></div>
+        <div class="manifesto-copy">
+          <p>GAÏA explore la construction d’une intelligence gardienne capable d’encadrer, de coordonner et de superviser d’autres systèmes d’intelligence artificielle.</p>
+          <p>Le projet ne présente pas une promesse achevée. Il documente une recherche progressive, ses preuves, ses limites et ce qui reste à établir.</p>
+          <div class="values" aria-label="Les trois valeurs de GAÏA">
+            <div class="value"><strong>Éternité</strong><span>Préserver le vivant, les connaissances et la mémoire dans le temps long.</span></div>
+            <div class="value"><strong>Humanité</strong><span>Maintenir le discernement et la responsabilité humaine au centre.</span></div>
+            <div class="value"><strong>Unité</strong><span>Relier nature, humanité et technologie dans un même équilibre.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split-band" aria-labelledby="preuve-title">
+      <div class="shell split-grid reveal">
+        <div>
+          <p class="eyebrow">Transparence</p>
+          <h2 class="serif-lead" id="preuve-title">Distinguer ce qui est exploré de ce qui a été observé.</h2>
+          <div class="status-legend">
+            <div class="legend-item"><span class="legend-mark proven"></span><div><strong>Capacité observée</strong><span>Fonctionnement documenté dans le journal public.</span></div></div>
+            <div class="legend-item"><span class="legend-mark research"></span><div><strong>Axe de recherche</strong><span>Hypothèse ou direction qui reste à expérimenter et prouver.</span></div></div>
+          </div>
+        </div>
+        <div class="proof-list">
+          <article class="proof"><span class="label">Observé</span><div><h3>Mémoire persistante</h3><p>Une mémoire relue au début des conversations et un contrôle d’intégrité externe ont été documentés.</p></div></article>
+          <article class="proof"><span class="label">Observé</span><div><h3>Base commune à plusieurs IA</h3><p>Claude et ChatGPT travaillent à partir d’un même ensemble de connaissances et de règles.</p></div></article>
+          <article class="proof"><span class="label">Recherche</span><div><h3>Supervision indépendante</h3><p>L’architecture de coordination reste une cible conceptuelle, non un système présenté comme entièrement opérationnel.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band"><div class="shell cta-grid"><p>Une recherche crédible se construit par les preuves, les limites et la mémoire de ses erreurs.</p><a class="button" href="journal.html">Lire le journal</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-grid"><span class="footer-name">GAÏA</span><span class="footer-motto">La technologie au service du vivant.</span><span class="footer-meta">gaia-node.com<br>Projet de recherche en construction</span></div></footer>
 </body>
 </html>
