@@ -1,0 +1,2 @@
+/* Retouches faites avec l'editeur local (editeur_site.py). Ne pas modifier a la main. */
+body > main:nth-of-type(1) > section:nth-of-type(1) { padding-top: 55px !important; padding-bottom: 55px !important; }
